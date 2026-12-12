@@ -2,6 +2,10 @@
 
 Ticket tracker with a Streamlit-first UI and SQLite storage. It can run without deploying a separate backend.
 
+## Live App
+
+https://tickettrackerapi.streamlit.app/
+
 ## Setup
 
 ```bash
