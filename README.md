@@ -1,25 +1,19 @@
-# PSEB Class Projects
+# PSEB: My Assignments
 
-This repository contains mini projects organized by week/class.
+My weekly assignments for the course. Each one lives in its own folder under `assignments/`
+with its own README and Streamlit app.
 
-## Project Index
+The teacher's course material is cloned separately into `ned-ai-bootcamp/` and is not part of this repo.
 
-### Week 1
-- **Class 1,2 - Mini Ticket Tracker**
-  - Folder: `week 1 class 1,2/`
-  - Live Streamlit App: https://tickettrackerapi.streamlit.app/
-  - Run file: `week 1 class 1,2/ui/streamlit_app.py`
+## Assignments
 
-## Recommended structure for upcoming classes
+| # | Project | Folder | Live app |
+|---|---------|--------|----------|
+| 1 | Mini Ticket Tracker (FastAPI + SQLite + Streamlit) | [assignments/assignment-1-ticket-tracker](assignments/assignment-1-ticket-tracker) | https://tickettrackerapi.streamlit.app/ |
+| 2 | Smart Phone Finder (pandas + NumPy + Streamlit) | [assignments/assignment-2-phone-finder](assignments/assignment-2-phone-finder) | https://phonefindersee.streamlit.app/ |
 
-For future uploads, keep one folder per class:
+## Adding the next assignment
 
-```text
-week-01/
-  class-01/
-  class-02/
-week-02/
-  class-01/
-```
-
-This keeps each mini project isolated and easy to deploy.
+Create `assignments/assignment-N-name/` with a `README.md`, `requirements.txt` and the Streamlit app.
+Use plain folder names (no spaces or commas) so Streamlit Cloud can install requirements.
+Then add a row to the table above.

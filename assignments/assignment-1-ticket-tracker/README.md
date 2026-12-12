@@ -30,7 +30,7 @@ Open http://localhost:8501.
 1. Open https://share.streamlit.io/
 2. Select repository `FarhanRajputFelix/PSEB`
 3. Branch: `main`
-4. Main file path: `week 1 class 1,2/ui/streamlit_app.py`
+4. Main file path: `assignments/assignment-1-ticket-tracker/ui/streamlit_app.py`
 5. Deploy
 
 The app uses local SQLite (`tickets.db` by default).
