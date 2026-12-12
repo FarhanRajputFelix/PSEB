@@ -1,0 +1,17 @@
+phone_id,model,brand,price_pkr,ram_gb,storage_gb,battery_mah,camera_mp,release_year,rating
+P01,Samsung Galaxy S24,Samsung,249999,8,256,4000,50,2024,4.7
+P02,Samsung Galaxy S24 Ultra,Samsung,399999,12,256,5000,200,2024,4.9
+P03,Samsung Galaxy A55,Samsung,134999,8,256,5000,50,2024,4.5
+P04,Samsung Galaxy A15, Samsung ,49999,6,128,5000,50,2024,4.2
+P05,iPhone 15,Apple,299999,6,128,3349,48,2023,4.8
+P06,iPhone 15 Pro Max,Apple,469999,8,256,4422,48,2023,4.9
+P07,iPhone 13,Apple,179999,4,128,3240,12,2021,4.6
+P08,Redmi Note 13,Xiaomi,54999,8,256,5000,108,2024,4.4
+P09,Redmi Note 13 Pro,Xiaomi,89999,8,256,5000,200,2024,4.6
+P10,Poco X6 Pro,Xiaomi,119999,12,512,5000,64,2024,4.7
+P11,Google Pixel 8,Google,189999,8,128,4575,50,2023,4.7
+P12,Google Pixel 7a,Google,104999,8,128,4385,64,2023,4.5
+P13,OnePlus 12R,OnePlus,169999,16,256,5500,50,2024,4.8
+P14,Tecno Camon 30,Tecno,59999,8,256,5000,50,2024,4.3
+P15,Infinix Zero 30,Infinix,64999,8,256,5000,108,2023,
+P16,Realme 12 Plus,Realme,74999,8,256,5000,50,2024,4.3

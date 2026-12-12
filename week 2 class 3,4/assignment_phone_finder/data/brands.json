@@ -1,0 +1,10 @@
+[
+  {"brand": "Samsung", "country": "South Korea", "official_pta_warranty": true},
+  {"brand": "Apple", "country": "USA", "official_pta_warranty": true},
+  {"brand": "Xiaomi", "country": "China", "official_pta_warranty": true},
+  {"brand": "Google", "country": "USA", "official_pta_warranty": false},
+  {"brand": "OnePlus", "country": "China", "official_pta_warranty": false},
+  {"brand": "Tecno", "country": "China", "official_pta_warranty": true},
+  {"brand": "Infinix", "country": "China", "official_pta_warranty": true},
+  {"brand": "Realme", "country": "China", "official_pta_warranty": true}
+]
