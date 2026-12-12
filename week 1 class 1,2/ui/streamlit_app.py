@@ -1,12 +1,16 @@
 """Streamlit-only UI for the Mini Ticket Tracker."""
 
 import os
+import sys
+from pathlib import Path
 
-from pydantic import ValidationError
 import streamlit as st
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
 from app.db import TicketDB
-from app.schemas import TicketCreate
 
 DB_PATH = os.getenv("DB_PATH", "tickets.db")
 db = TicketDB(DB_PATH)
@@ -23,13 +27,13 @@ with st.form("create_ticket"):
     submitted = st.form_submit_button("Create Ticket")
 
     if submitted:
-        try:
-            payload = TicketCreate(title=title, description=description, priority=priority)
-            db.create_ticket(payload.title, payload.description, payload.priority.value)
+        clean_title = title.strip()
+        if not clean_title:
+            st.error("Please provide a non-empty title.")
+        else:
+            db.create_ticket(clean_title, description.strip(), priority)
             st.success("Ticket created.")
             st.rerun()
-        except ValidationError:
-            st.error("Please provide a non-empty title and valid values.")
 
 st.subheader("All Tickets")
 tickets = db.list_tickets()
