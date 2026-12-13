@@ -12,8 +12,15 @@ The teacher's course material is cloned separately into `ned-ai-bootcamp/` and i
 | 1 | Mini Ticket Tracker (FastAPI + SQLite + Streamlit) | [assignments/assignment-1-ticket-tracker](assignments/assignment-1-ticket-tracker) | https://tickettrackerapi.streamlit.app/ |
 | 2 | Smart Phone Finder (pandas + NumPy + Streamlit) | [assignments/assignment-2-phone-finder](assignments/assignment-2-phone-finder) | https://phonefindersee.streamlit.app/ |
 
+## Class work (in-class labs)
+
+| Lab | Folder |
+|-----|--------|
+| Week 2 Day 1, Class 2: Food Delivery Orders Cleaner | [classwork/week2-day1-class2-orders-cleaner](classwork/week2-day1-class2-orders-cleaner) |
+| Week 2 Day 1, Class 3: YouTube Trending EDA | [classwork/week2-day1-class3-youtube-eda](classwork/week2-day1-class3-youtube-eda) |
+
 ## Adding the next assignment
 
-Create `assignments/assignment-N-name/` with a `README.md`, `requirements.txt` and the Streamlit app.
+Create `assignments/assignment-N-name/` (graded work) or `classwork/<week-day-class-name>/` (in-class labs) with a `README.md`, `requirements.txt` and the Streamlit app.
 Use plain folder names (no spaces or commas) so Streamlit Cloud can install requirements.
 Then add a row to the table above.
