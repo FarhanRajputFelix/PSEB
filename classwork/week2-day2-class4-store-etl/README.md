@@ -1,8 +1,14 @@
 # Class work: Store SQL & ETL Pipeline (Week 2, Day 2, Lab 4)
 
-`my_labs/lab4_store_etl.py` extends the class ETL script with a LEFT JOIN (customers with zero orders),
-a parameterized HAVING query `get_active_customers(conn, min_orders)`, a `quality_report.json`,
-and idempotent loading (run it twice, same result).
+Two versions of the same lab:
 
-Run from this folder: `python my_labs/lab4_store_etl.py`  (needs only pandas).
-`data/raw/` is never modified; outputs go to `data/cleaned/`.
+- `cli/lab4_store_etl.py`: command-line version. Run: `python cli/lab4_store_etl.py`
+- `web/`: Streamlit version (`app.py` UI, `store_etl.py` logic). Run: `cd web` then `streamlit run app.py`
+
+Both read `data/raw/` (never modified) and write to `data/cleaned/`:
+`store.db`, `city_revenue_summary.csv`, `quality_report.json`.
+
+Covers: LEFT JOIN for customers with zero orders, parameterized HAVING query, quality report,
+and idempotent loading (run twice, same result).
+
+Install: `pip install -r requirements.txt`
