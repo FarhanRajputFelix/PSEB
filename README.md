@@ -18,6 +18,7 @@ The teacher's course material is cloned separately into `ned-ai-bootcamp/` and i
 |-----|--------|
 | Week 2 Day 1, Class 2: Food Delivery Orders Cleaner | [classwork/week2-day1-class2-orders-cleaner](classwork/week2-day1-class2-orders-cleaner) |
 | Week 2 Day 1, Class 3: YouTube Trending EDA | [classwork/week2-day1-class3-youtube-eda](classwork/week2-day1-class3-youtube-eda) |
+| Week 2 Day 2, Class 4: Store SQL & ETL Pipeline | [classwork/week2-day2-class4-store-etl](classwork/week2-day2-class4-store-etl) |
 
 ## Adding the next assignment
 

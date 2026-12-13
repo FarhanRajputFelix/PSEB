@@ -1,0 +1,8 @@
+{
+  "raw_orders": 12,
+  "duplicates_removed": 1,
+  "negative_prices_removed": 1,
+  "clean_orders": 10,
+  "db_customers_rows": 7,
+  "db_orders_rows": 10
+}
