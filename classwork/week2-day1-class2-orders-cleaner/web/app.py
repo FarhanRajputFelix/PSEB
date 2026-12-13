@@ -37,7 +37,7 @@ ORDER_LABELS = {
 
 raw_df = pd.read_csv(uploaded)
 with st.expander(f"Preview Raw Data ({len(raw_df)} rows — untouched)", expanded=False):
-    st.dataframe(raw_df.head(15).rename(columns=ORDER_LABELS), use_container_width=True, hide_index=True)
+    st.dataframe(raw_df.head(15).rename(columns=ORDER_LABELS), width="stretch", hide_index=True)
 
 if st.button("Run Cleaning Pipeline", type="primary"):
     with st.status("Running data cleaning pipeline...", expanded=True) as status:
@@ -69,7 +69,7 @@ if st.button("Run Cleaning Pipeline", type="primary"):
         st.warning(
             f"**Remaining Lab 2 Issues Detected:** {len(unmapped_cities)} raw city variants · "
             f"{neg_count} negative prices · {extreme_count} extreme price outliers · "
-            f"{bad_ratings} out-of-range ratings. Fix these in `03_data_cleaning/web/orders_cleaner.py` and re-run!"
+            f"{bad_ratings} out-of-range ratings. Fix these in `web/orders_cleaner.py` and re-run!"
         )
     else:
         st.success("All validation checks passed with zero silent data loss!")
@@ -79,7 +79,7 @@ if st.button("Run Cleaning Pipeline", type="primary"):
         st.subheader("Cleaned Output Preview")
         st.dataframe(
             cleaned_df.head(20).rename(columns=ORDER_LABELS),
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
             column_config={
                 "Order Date": st.column_config.DateColumn("Order Date", format="YYYY-MM-DD"),
