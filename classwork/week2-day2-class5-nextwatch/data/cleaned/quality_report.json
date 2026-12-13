@@ -1,0 +1,12 @@
+{
+  "raw_movies": 15,
+  "clean_movies": 15,
+  "raw_ratings": 2085,
+  "clean_ratings": 1891,
+  "ratings_for_unknown_movies": 0,
+  "genres_normalized": 7,
+  "future_years_nulled": 2,
+  "duplicates_removed": 140,
+  "invalid_ratings_dropped": 54,
+  "rows_accounted_for": true
+}

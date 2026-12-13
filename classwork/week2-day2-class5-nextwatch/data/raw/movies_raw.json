@@ -1,0 +1,227 @@
+[
+  {
+    "movie_id": "M01",
+    "title": "Interstellar",
+    "genre": " sci-fi ",
+    "release_year": 2014,
+    "vec": [
+      1.0,
+      0.4,
+      0.8,
+      0.5,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M02",
+    "title": "Inception",
+    "genre": "SciFi",
+    "release_year": 2010,
+    "vec": [
+      1.0,
+      0.8,
+      0.3,
+      0.9,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M03",
+    "title": "The Dark Knight",
+    "genre": "ACTION",
+    "release_year": 2008,
+    "vec": [
+      0.0,
+      1.0,
+      0.7,
+      0.9,
+      0.0,
+      0.4,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M04",
+    "title": "Parasite",
+    "genre": "Thriller",
+    "release_year": 2019,
+    "vec": [
+      0.0,
+      0.2,
+      0.9,
+      1.0,
+      0.4,
+      0.8,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M05",
+    "title": "3 Idiots",
+    "genre": " comedy ",
+    "release_year": 2009,
+    "vec": [
+      0.0,
+      0.0,
+      0.9,
+      0.0,
+      1.0,
+      0.2,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M06",
+    "title": "The Matrix",
+    "genre": "SCI-FI",
+    "release_year": 1999,
+    "vec": [
+      1.0,
+      0.9,
+      0.2,
+      0.7,
+      0.0,
+      1.0,
+      0.3
+    ]
+  },
+  {
+    "movie_id": "M07",
+    "title": "Spider-Verse",
+    "genre": "Action",
+    "release_year": 2018,
+    "vec": [
+      0.7,
+      1.0,
+      0.4,
+      0.2,
+      0.7,
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M08",
+    "title": "Shutter Island",
+    "genre": "thriller",
+    "release_year": 2010,
+    "vec": [
+      0.2,
+      0.1,
+      0.8,
+      1.0,
+      0.0,
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M09",
+    "title": "Arrival",
+    "genre": "Sci-Fi",
+    "release_year": 2016,
+    "vec": [
+      1.0,
+      0.0,
+      0.9,
+      0.5,
+      0.0,
+      0.9,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M10",
+    "title": "Dune: Part Two",
+    "genre": "Sci-Fi",
+    "release_year": 2099,
+    "vec": [
+      1.0,
+      0.9,
+      0.6,
+      0.4,
+      0.0,
+      0.5,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M11",
+    "title": "Superbad",
+    "genre": "Comedy",
+    "release_year": 2007,
+    "vec": [
+      0.0,
+      0.0,
+      0.2,
+      0.0,
+      1.0,
+      0.0,
+      0.7
+    ]
+  },
+  {
+    "movie_id": "M12",
+    "title": "Student Short Film",
+    "genre": "Drama",
+    "release_year": 2023,
+    "vec": [
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.2,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M13",
+    "title": "Indie Sci-Fi Test",
+    "genre": "sci-fi",
+    "release_year": 2022,
+    "vec": [
+      1.0,
+      0.0,
+      0.3,
+      0.0,
+      0.0,
+      0.4,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M14",
+    "title": "Upcoming Space Epic",
+    "genre": "Sci-Fi",
+    "release_year": 2099,
+    "vec": [
+      1.0,
+      0.6,
+      0.5,
+      0.3,
+      0.0,
+      0.7,
+      1.0
+    ]
+  },
+  {
+    "movie_id": "M15",
+    "title": "Karachi Nights",
+    "genre": "Drama",
+    "release_year": 2025,
+    "vec": [
+      0.0,
+      0.1,
+      1.0,
+      0.2,
+      0.3,
+      0.1,
+      1.0
+    ]
+  }
+]
