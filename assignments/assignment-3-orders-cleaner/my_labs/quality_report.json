@@ -1,0 +1,10 @@
+{
+  "raw_rows": 200,
+  "duplicates_removed": 15,
+  "non_numeric_totals_dropped": 2,
+  "negative_totals_dropped": 3,
+  "outlier_totals_dropped": 4,
+  "invalid_ratings_nulled": 1,
+  "unrated_orders_preserved": 81,
+  "clean_rows": 176
+}

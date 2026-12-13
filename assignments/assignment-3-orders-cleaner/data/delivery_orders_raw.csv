@@ -1,0 +1,201 @@
+order_id,city,category,order_date,order_total_pkr,delivery_mins,status,delivery_rating
+ORD-1133,khi,Desserts,2026-11-14,N/A,41,delivered,5.0
+ORD-1099,Lahore,Burgers,2026-11-21,850,48,delivered,
+ORD-1045,Islamabad,Desserts,2026-11-14,1800,53,delivered,
+ORD-1004,Karachi, pizza ,13/11/2026,2200,56,delivered,4.5
+ORD-1015,KHI,Pizza,2026-11-04,1800,33,delivered,
+ORD-1102,Lahore,Pizza,2026-11-02,650,36,delivered,3.5
+ORD-1085, islamabad , bbq ,2026-11-02,2200,56,delivered,
+ORD-1005,Islamabad, bbq ,2026-11-10,2200,54,delivered,3.0
+ORD-1057, lahore ,Desserts,2026-11-18,1450,49,delivered,
+ORD-1143,Karachi,Burgers,2026-11-05,850,29,delivered,5.0
+ORD-1070,Lahore,Pizza,2026-11-23,650,51,delivered,
+ORD-1027,Karachi, desserts ,06/11/2026,850,61,delivered,5.0
+ORD-1097,Lahore,Pizza,2026-11-23,2750,42,delivered,3.0
+ORD-1001,Islamabad,Biryani,2026-11-08,850,61,cancelled,
+ORD-1083,Islamabad, bbq ,2026-11-08,1800,27,delivered,
+ORD-1023,Karachi,BBQ,2026-11-28,650,59,cancelled,
+ORD-1021,Karachi,BBQ,2026-11-14,650,61,delivered,
+ORD-1154,Karachi,Burgers,2026-11-10,850,50,cancelled,
+ORD-1180,Karachi,Burgers,2026-11-15,3400,23,delivered,3.0
+ORD-1121,Lahore,Desserts,2026-11-06,1100,65,delivered,9.0
+ORD-1017,LHR,Desserts,2026-11-07,1450,63,delivered,4.0
+ORD-1029,Karachi,BBQ,2026-11-21,2200,22,delivered,5.0
+ORD-1182,Karachi,Burgers,2026-11-08,650,41,cancelled,
+ORD-1035,LHR,BBQ,04/11/2026,1100,52,delivered,5.0
+ORD-1126,Islamabad,BBQ,2026-11-08,3400,43,delivered,4.0
+ORD-1127,Lahore,Pizza,2026-11-05,3400,22,delivered,3.0
+ORD-1048,isb,Desserts,2026-11-27,1450,61,delivered,
+ORD-1076,lhr,Burgers,2026-11-25,650,54,delivered,4.5
+ORD-1179,LHR,Biryani,2026-11-09,1450,57,delivered,4.5
+ORD-1020,Islamabad,Pizza,2026-11-07,3400,33,delivered,3.5
+ORD-1096,LHR,Desserts,2026-11-11,1450,54,delivered,
+ORD-1110,KHI,Pizza,2026-11-09,1800,48,delivered,4.0
+ORD-1151,Lahore,Desserts,11/11/2026,1100,40,delivered,4.5
+ORD-1170,khi, bbq ,07/11/2026,1450,20,delivered,5.0
+ORD-1067, islamabad ,Burgers,2026-11-24,1800,57,cancelled,
+ORD-1030,Karachi,Desserts,09/11/2026,2200,22,delivered,3.5
+ORD-1080, islamabad ,Pizza,2026-11-02,850,31,delivered,
+ORD-1135, islamabad ,BBQ,2026-11-25,2200,45,delivered,
+ORD-1168,Lahore,Pizza,2026-11-12,2200,33,delivered,4.0
+ORD-1108,KHI,Pizza,2026-11-07,1100,58,delivered,3.0
+ORD-1032,lhr,Biryani,2026-11-05,850,65,cancelled,
+ORD-1043,Islamabad,BBQ,2026-11-07,2750,18,cancelled,
+ORD-1065,isb, burgers ,2026-11-25,850,54,delivered,
+ORD-1051,ISB, bbq ,2026-11-08,850,47,delivered,5.0
+ORD-1083,Islamabad, bbq ,2026-11-08,1800,27,delivered,
+ORD-1073,Lahore,BBQ,2026-11-09,1450,38,delivered,3.5
+ORD-1039,Lahore,BBQ,2026-11-27,2200,37,delivered,
+ORD-1175,Islamabad,Desserts,2026-11-09,650,22,delivered,3.5
+ORD-1173,Islamabad,Biryani,2026-11-03,1100,52,delivered,
+ORD-1049,Karachi, biryani ,2026-11-16,850,47,delivered,5.0
+ORD-1055,Islamabad, burgers ,2026-11-14,3400,44,delivered,
+ORD-1091,Karachi,Desserts,2026-11-10,3400,25,delivered,5.0
+ORD-1022,Islamabad,Biryani,2026-11-07,1100,45,delivered,
+ORD-1101,Islamabad,Burgers,2026-11-10,850,45,delivered,3.0
+ORD-1042,Lahore,Biryani,2026-11-12,2200,45,cancelled,
+ORD-1026,KHI, desserts ,11/11/2026,3400,50,cancelled,
+ORD-1115,Islamabad,BBQ,2026-11-22,2750,55,delivered,3.0
+ORD-1009,Karachi,Pizza,2026-11-03,2200,31,delivered,4.5
+ORD-1166,Islamabad,Burgers,2026-11-01,1450,54,delivered,
+ORD-1136,ISB,BBQ,10/11/2026,2750,56,delivered,
+ORD-1185,Lahore,Desserts,2026-11-06,1100,45,cancelled,
+ORD-1156,ISB,Burgers,2026-11-02,1450,46,cancelled,
+ORD-1174,Karachi,Pizza,2026-11-20,1100,62,delivered,3.0
+ORD-1036,Islamabad,BBQ,2026-11-10,650,40,delivered,3.0
+ORD-1058,Lahore,BBQ,2026-11-22,1100,47,delivered,5.0
+ORD-1100, islamabad ,Biryani,2026-11-28,2750,38,delivered,3.0
+ORD-1125,Islamabad,BBQ,14/11/2026,850,59,cancelled,
+ORD-1010,Karachi,Burgers,2026-11-18,2750,55,delivered,3.5
+ORD-1086,khi,Desserts,2026-11-01,1800,54,delivered,3.5
+ORD-1090,khi,Desserts,2026-11-02,2200,57,delivered,3.0
+ORD-1112,Lahore,Pizza,2026-11-15,1800,55,delivered,4.0
+ORD-1072, karachi ,Burgers,2026-11-19,2200,45,cancelled,
+ORD-1073,Lahore,BBQ,2026-11-09,1450,38,delivered,3.5
+ORD-1114,Islamabad, bbq ,2026-11-02,1800,49,delivered,
+ORD-1172,Lahore,Pizza,2026-11-13,150000,29,delivered,4.0
+ORD-1006,Islamabad,Pizza,2026-11-28,850,42,delivered,4.0
+ORD-1123, lahore , biryani ,2026-11-16,2750,61,delivered,4.5
+ORD-1052,ISB,Pizza,2026-11-15,2750,53,delivered,4.5
+ORD-1047,ISB,Pizza,2026-11-15,-900,28,delivered,
+ORD-1141, karachi ,Desserts,2026-11-03,1800,65,delivered,
+ORD-1018,LHR,BBQ,08/11/2026,650,55,cancelled,
+ORD-1056, lahore ,Desserts,2026-11-01,2750,48,delivered,4.0
+ORD-1014,Islamabad,Pizza,2026-11-17,1100,41,delivered,5.0
+ORD-1002,KHI, bbq ,2026-11-03,650,53,delivered,5.0
+ORD-1133,khi,Desserts,2026-11-14,N/A,41,delivered,5.0
+ORD-1092,khi,Burgers,2026-11-01,850,32,delivered,3.0
+ORD-1061, karachi ,Biryani,2026-11-02,N/A,32,delivered,3.0
+ORD-1181,ISB,Pizza,2026-11-28,1100,41,cancelled,
+ORD-1084,LHR,Desserts,15/11/2026,1800,62,delivered,5.0
+ORD-1157,lhr,BBQ,2026-11-08,3400,30,delivered,5.0
+ORD-1182,Karachi,Burgers,2026-11-08,650,41,cancelled,
+ORD-1130,Karachi,Desserts,2026-11-25,1450,45,cancelled,
+ORD-1094,LHR,Burgers,2026-11-20,1100,22,delivered,4.5
+ORD-1007,Karachi,Pizza,2026-11-09,850,56,delivered,3.5
+ORD-1046, islamabad ,Burgers,2026-11-10,650,37,delivered,
+ORD-1162,Lahore,Pizza,05/11/2026,3400,62,delivered,4.5
+ORD-1138,LHR,Burgers,2026-11-27,2200,22,delivered,3.0
+ORD-1031,LHR,Pizza,2026-11-26,650,60,cancelled,
+ORD-1059, karachi ,Desserts,01/11/2026,2750,26,delivered,
+ORD-1065,isb, burgers ,2026-11-25,850,54,delivered,
+ORD-1051,ISB, bbq ,2026-11-08,850,47,delivered,5.0
+ORD-1176,Karachi,Desserts,15/11/2026,850,33,delivered,5.0
+ORD-1003,Lahore,BBQ,2026-11-26,1100,62,delivered,
+ORD-1106,Lahore,BBQ,2026-11-04,2200,54,delivered,4.0
+ORD-1015,KHI,Pizza,2026-11-04,1800,33,delivered,
+ORD-1109, lahore ,Biryani,24/11/2026,-550,65,delivered,
+ORD-1060, lahore ,Pizza,2026-11-11,2750,35,delivered,
+ORD-1066,lhr, pizza ,2026-11-21,2750,49,delivered,4.0
+ORD-1131,ISB, desserts ,2026-11-22,1800,19,delivered,
+ORD-1118,khi,Burgers,2026-11-20,650,39,delivered,5.0
+ORD-1098,KHI,Desserts,2026-11-04,3400,24,cancelled,
+ORD-1043,Islamabad,BBQ,2026-11-07,2750,18,cancelled,
+ORD-1153,khi,BBQ,2026-11-01,1100,31,delivered,4.5
+ORD-1093,Islamabad,BBQ,2026-11-10,1800,44,delivered,3.5
+ORD-1074,Karachi,BBQ,2026-11-19,1800,24,delivered,
+ORD-1042,Lahore,Biryani,2026-11-12,2200,45,cancelled,
+ORD-1105,Lahore,Desserts,2026-11-15,1800,58,delivered,4.5
+ORD-1177,KHI,Burgers,2026-11-12,850,54,delivered,4.5
+ORD-1139,Lahore,BBQ,2026-11-28,2750,54,delivered,4.5
+ORD-1150,Lahore, desserts ,2026-11-21,850,39,delivered,4.5
+ORD-1134,Islamabad,Biryani,2026-11-25,850,35,delivered,4.5
+ORD-1171,LHR,BBQ,2026-11-25,1800,40,delivered,4.0
+ORD-1079,LHR,Desserts,2026-11-08,2750,46,delivered,
+ORD-1111, karachi ,Biryani,2026-11-08,2750,53,delivered,
+ORD-1050,khi,BBQ,08/11/2026,650,24,delivered,
+ORD-1122, lahore ,Pizza,2026-11-04,1450,57,delivered,5.0
+ORD-1038,khi,Pizza,2026-11-14,1450,35,delivered,3.0
+ORD-1013,lhr, pizza ,2026-11-14,650,64,delivered,3.5
+ORD-1025, lahore ,Pizza,2026-11-24,85000,30,delivered,
+ORD-1146,Lahore,Biryani,28/11/2026,2750,47,cancelled,
+ORD-1064,Karachi,Desserts,2026-11-13,1450,22,cancelled,
+ORD-1116,LHR,BBQ,09/11/2026,2200,31,delivered,3.5
+ORD-1069,LHR,Desserts,11/11/2026,2200,29,delivered,
+ORD-1032,lhr,Biryani,2026-11-05,850,65,cancelled,
+ORD-1120,Karachi,Burgers,2026-11-18,1100,25,delivered,
+ORD-1062,Karachi,Burgers,2026-11-20,1100,48,delivered,3.5
+ORD-1144, islamabad ,Desserts,2026-11-20,2200,27,delivered,
+ORD-1028,KHI, desserts ,2026-11-03,2200,34,delivered,4.0
+ORD-1132,Lahore, pizza ,28/11/2026,2750,22,delivered,3.0
+ORD-1095,LHR,Pizza,2026-11-10,3400,27,delivered,4.0
+ORD-1034,Karachi,BBQ,02/11/2026,1100,58,delivered,
+ORD-1103,KHI,BBQ,2026-11-26,1100,23,cancelled,
+ORD-1089,LHR,Biryani,2026-11-11,850,43,cancelled,
+ORD-1082,Lahore,Biryani,2026-11-23,3400,22,delivered,5.0
+ORD-1081,Karachi,Burgers,2026-11-03,2750,46,cancelled,
+ORD-1037,LHR,BBQ,2026-11-24,1450,28,delivered,3.0
+ORD-1088, lahore ,Pizza,2026-11-04,150000,62,delivered,
+ORD-1053,Lahore,Burgers,2026-11-09,3400,58,delivered,
+ORD-1119,Karachi,Desserts,2026-11-07,1450,39,delivered,5.0
+ORD-1183,Islamabad,BBQ,18/11/2026,850,22,delivered,4.5
+ORD-1184, islamabad ,BBQ,03/11/2026,2200,59,delivered,5.0
+ORD-1113,khi,Burgers,2026-11-20,2200,57,delivered,4.5
+ORD-1041,lhr,Desserts,01/11/2026,1800,29,cancelled,
+ORD-1016,Islamabad,Biryani,27/11/2026,1100,26,delivered,3.5
+ORD-1019,KHI, burgers ,2026-11-23,1450,22,delivered,3.0
+ORD-1117,Lahore,Pizza,2026-11-21,2750,35,delivered,4.5
+ORD-1077,Lahore,Biryani,2026-11-28,850,43,delivered,
+ORD-1104,LHR,Burgers,19/11/2026,3400,58,delivered,3.0
+ORD-1063,lhr,Pizza,2026-11-06,850,28,delivered,
+ORD-1124,Karachi,Pizza,03/11/2026,2200,42,cancelled,
+ORD-1058,Lahore,BBQ,2026-11-22,1100,47,delivered,5.0
+ORD-1075,Lahore, pizza ,18/11/2026,650,21,cancelled,
+ORD-1140,Lahore, bbq ,2026-11-11,999999,41,delivered,3.0
+ORD-1089,LHR,Biryani,2026-11-11,850,43,cancelled,
+ORD-1128,Lahore,Pizza,18/11/2026,2200,60,delivered,4.5
+ORD-1178,lhr,Pizza,04/11/2026,1100,49,cancelled,
+ORD-1164, islamabad ,Biryani,2026-11-08,650,33,delivered,5.0
+ORD-1159,Karachi,Biryani,2026-11-28,850,63,cancelled,
+ORD-1107,khi,BBQ,2026-11-19,650,56,delivered,4.0
+ORD-1147,isb,Biryani,2026-11-26,1450,38,cancelled,
+ORD-1054,khi,Pizza,2026-11-11,850,26,delivered,
+ORD-1167,Islamabad,Desserts,2026-11-03,650,42,delivered,
+ORD-1068, lahore ,BBQ,2026-11-19,1450,23,delivered,3.5
+ORD-1148,LHR,Burgers,15/11/2026,2200,63,delivered,3.5
+ORD-1078,isb,Biryani,2026-11-26,1800,23,delivered,
+ORD-1012,LHR,BBQ,2026-11-18,-900,64,delivered,5.0
+ORD-1021,Karachi,BBQ,2026-11-14,650,61,delivered,
+ORD-1008, karachi ,BBQ,2026-11-21,1450,61,delivered,3.0
+ORD-1011, islamabad ,Biryani,28/11/2026,1100,61,delivered,4.5
+ORD-1145,lhr,Pizza,19/11/2026,850,37,delivered,3.0
+ORD-1087,LHR,BBQ,2026-11-06,2750,58,delivered,4.5
+ORD-1155,ISB,Biryani,2026-11-25,2750,27,delivered,
+ORD-1160,Karachi,Biryani,2026-11-09,1100,45,delivered,3.5
+ORD-1169,Karachi,Pizza,2026-11-27,3400,62,delivered,3.5
+ORD-1040,Islamabad,BBQ,28/11/2026,1800,40,cancelled,
+ORD-1040,Islamabad,BBQ,28/11/2026,1800,40,cancelled,
+ORD-1149,Karachi,BBQ,2026-11-17,1100,41,delivered,4.5
+ORD-1152,KHI,Biryani,2026-11-13,2200,26,cancelled,
+ORD-1044,isb,Burgers,2026-11-03,2200,57,delivered,3.0
+ORD-1165,Lahore,Biryani,2026-11-16,650,58,cancelled,
+ORD-1129,Islamabad,Pizza,12/11/2026,1450,27,delivered,
+ORD-1024,Karachi,Burgers,2026-11-16,2750,21,delivered,4.5
+ORD-1137,Lahore,Burgers,2026-11-10,650,49,delivered,
+ORD-1158, lahore ,Pizza,2026-11-17,1100,30,cancelled,
+ORD-1078,isb,Biryani,2026-11-26,1800,23,delivered,
+ORD-1161,Lahore,Biryani,2026-11-13,1450,42,delivered,3.0
+ORD-1033,Karachi,Pizza,2026-11-23,1800,50,delivered,
+ORD-1071, islamabad ,BBQ,2026-11-08,3400,46,delivered,
+ORD-1142,Karachi,Desserts,2026-11-17,2200,40,delivered,
+ORD-1163,LHR,Biryani,2026-11-01,1100,53,cancelled,
