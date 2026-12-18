@@ -9,7 +9,7 @@ The teacher's course material is cloned separately into `ned-ai-bootcamp/` and i
 
 | # | Project | Where | Live app |
 |---|---------|--------|----------|
-| 1 | Mini Ticket Tracker (FastAPI + SQLite + Streamlit) | [own repo: assignment-1-ticket-tracker](https://github.com/FarhanRajputFelix/assignment-1-ticket-tracker) | deploy from the new repo, see its README (replace link once redeployed) |
+| 1 | Mini Ticket Tracker (FastAPI + SQLite + Streamlit) | [own repo: assignment-1-ticket-tracker](https://github.com/FarhanRajputFelix/assignment-1-ticket-tracker) https://ticket-trackerx.streamlit.app/ |
 | 2 | Smart Phone Finder (pandas + NumPy + Streamlit) | [assignments/assignment-2-phone-finder](assignments/assignment-2-phone-finder) | https://phonefindersee.streamlit.app/ |
 
 ## Class work (in-class labs)
