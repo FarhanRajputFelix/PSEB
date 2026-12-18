@@ -1,15 +1,15 @@
 # PSEB: My Assignments
 
-My weekly assignments for the course. Each one lives in its own folder under `assignments/`
-with its own README and Streamlit app.
+Course workspace. Graded assignments are kept apart from in-class labs: `assignments/` holds assignments
+that live here, and `classwork/` holds the in-class labs. Assignment 1 was submitted as its own standalone repo.
 
 The teacher's course material is cloned separately into `ned-ai-bootcamp/` and is not part of this repo.
 
 ## Assignments
 
-| # | Project | Folder | Live app |
+| # | Project | Where | Live app |
 |---|---------|--------|----------|
-| 1 | Mini Ticket Tracker (FastAPI + SQLite + Streamlit) | [assignments/assignment-1-ticket-tracker](assignments/assignment-1-ticket-tracker) | https://tickettrackerapi.streamlit.app/ |
+| 1 | Mini Ticket Tracker (FastAPI + SQLite + Streamlit) | [own repo: assignment-1-ticket-tracker](https://github.com/FarhanRajputFelix/assignment-1-ticket-tracker) | needs the API hosted, see its README |
 | 2 | Smart Phone Finder (pandas + NumPy + Streamlit) | [assignments/assignment-2-phone-finder](assignments/assignment-2-phone-finder) | https://phonefindersee.streamlit.app/ |
 
 ## Class work (in-class labs)
@@ -23,6 +23,6 @@ The teacher's course material is cloned separately into `ned-ai-bootcamp/` and i
 
 ## Adding the next assignment
 
-Create `assignments/assignment-N-name/` (graded work) or `classwork/<week-day-class-name>/` (in-class labs) with a `README.md`, `requirements.txt` and the Streamlit app.
+Create `assignments/assignment-N-name/` (graded work, or a separate repo if it is submitted standalone) or `classwork/<week-day-class-name>/` (in-class labs) with a `README.md`, `requirements.txt` and the Streamlit app.
 Use plain folder names (no spaces or commas) so Streamlit Cloud can install requirements.
 Then add a row to the table above.
